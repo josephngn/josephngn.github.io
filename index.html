@@ -13,19 +13,19 @@
 <meta name="description" content="Joseph Nguyen, a mechanical engineering student at Texas A&amp;M with a software background and a growing hardware side. Cut a live learning platform's load times by 97%. Interested in controls and data acquisition work.">
 <meta name="author" content="Joseph Nguyen">
 <meta name="keywords" content="Joseph Nguyen, Texas A&amp;M, mechanical engineering, software engineer intern, data acquisition, DAQ, home lab, Linux, Raspberry Pi, College Station">
-<link rel="canonical" href="https://joeyseft1.github.io/">
+<link rel="canonical" href="https://josephngn.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Joseph Nguyen">
-<meta property="og:url" content="https://joeyseft1.github.io/">
+<meta property="og:url" content="https://josephngn.github.io/">
 <meta property="og:title" content="Joseph Nguyen · Mechanical Engineering &amp; Software">
 <meta property="og:description" content="Texas A&amp;M mechanical engineering student with a software background. Interested in controls and data acquisition work.">
-<meta property="og:image" content="https://joeyseft1.github.io/og-image.png">
+<meta property="og:image" content="https://josephngn.github.io/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Joseph Nguyen · Mechanical Engineering &amp; Software">
 <meta name="twitter:description" content="Texas A&amp;M mechanical engineering student with a software background.">
-<meta name="twitter:image" content="https://joeyseft1.github.io/og-image.png">
+<meta name="twitter:image" content="https://josephngn.github.io/og-image.png">
 <meta name="theme-color" content="#f6f4f1">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%23161513'/%3E%3Ctext x='32' y='34' fill='%23f6f4f1' font-family='Helvetica,Arial,sans-serif' font-size='27' font-weight='700' text-anchor='middle' dominant-baseline='central'%3EJN%3C/text%3E%3C/svg%3E">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -72,7 +72,7 @@
   }
 </style>
 <script src="./image-slot.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Joseph Nguyen","url":"https://joeyseft1.github.io/","email":"mailto:joeysngn@gmail.com","jobTitle":"Engineering Student","description":"Mechanical engineering student at Texas A&M with a software background in full-stack development and an interest in data acquisition and vehicle dynamics.","address":{"@type":"PostalAddress","addressLocality":"College Station","addressRegion":"TX","addressCountry":"US"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Texas A&M University"},"knowsAbout":["Software engineering","Data acquisition","Vehicle dynamics","Database optimization","Web scraping","Linux","Self-hosting","PCB design"],"sameAs":["https://www.linkedin.com/in/joseph-nguyen-a05517267/","https://www.youtube.com/@joeysngn"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Joseph Nguyen","url":"https://josephngn.github.io/","email":"mailto:joeysngn@gmail.com","jobTitle":"Engineering Student","description":"Mechanical engineering student at Texas A&M with a software background in full-stack development and an interest in data acquisition and vehicle dynamics.","address":{"@type":"PostalAddress","addressLocality":"College Station","addressRegion":"TX","addressCountry":"US"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Texas A&M University"},"knowsAbout":["Software engineering","Data acquisition","Vehicle dynamics","Database optimization","Web scraping","Linux","Self-hosting","PCB design"],"sameAs":["https://www.linkedin.com/in/joseph-nguyen-a05517267/","https://www.youtube.com/@joeysngn"]}</script>
 </helmet>
 <template id="__bundler_thumbnail"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="#161513"></rect><text x="50" y="50" fill="#f6f4f1" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" dominant-baseline="central">JN</text></svg></template>
 <div data-theme="{{ theme }}" style="min-height:100vh;background:var(--paper);color:var(--ink);transition:background 240ms ease,color 240ms ease">
@@ -84,7 +84,7 @@
       <span id="brand-loc" style="flex:0 0 auto;font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;color:var(--mute);transition:opacity 300ms ease,max-width 300ms ease;overflow:hidden;white-space:nowrap;max-width:220px">College Station, TX</span>
     </button>
     <nav style="position:relative;display:flex;align-items:center;gap:4px">
-      <span id="nav-pill" style="position:absolute;left:0;top:50%;height:28px;margin-top:-14px;border-radius:6px;background:var(--accent-soft);opacity:0;transform:translateX(0);transition:transform 420ms cubic-bezier(.16,.84,.24,1),width 420ms cubic-bezier(.16,.84,.24,1),opacity 260ms ease;pointer-events:none"></span>
+      <span id="nav-pill" style="position:absolute;left:0;top:0;height:28px;border-radius:6px;background:var(--accent-soft);opacity:0;transform:translate(0,0);transition:transform 420ms cubic-bezier(.16,.84,.24,1),width 420ms cubic-bezier(.16,.84,.24,1),opacity 260ms ease;pointer-events:none"></span>
       <sc-for list="{{ nav }}" as="item" hint-placeholder-count="4">
         <button onClick="{{ item.go }}" data-active="{{ item.active }}" style="font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:0.1em;text-transform:uppercase;white-space:nowrap;background:none;border:0;padding:8px 11px;border-radius:6px;cursor:pointer;color:{{ item.color }}" style-hover="color:var(--ink);background:var(--accent-soft)">{{ item.label }}</button>
       </sc-for>
@@ -679,7 +679,7 @@ class Component extends DCLogic {
         if (!active) { pill.style.opacity = '0'; return; }
         const nr = nav.getBoundingClientRect(), ar = active.getBoundingClientRect();
         pill.style.width = ar.width + 'px';
-        pill.style.transform = 'translateX(' + (ar.left - nr.left) + 'px)';
+        pill.style.transform = 'translate(' + (ar.left - nr.left) + 'px,' + (ar.top - nr.top + ar.height / 2 - 14) + 'px)';
         pill.style.opacity = '1';
       };
       place();
@@ -691,7 +691,7 @@ class Component extends DCLogic {
           const nr = nav.getBoundingClientRect(), br = b.getBoundingClientRect();
           if (!b.hasAttribute('data-active')) return;
           pill.style.width = br.width + 'px';
-          pill.style.transform = 'translateX(' + (br.left - nr.left) + 'px)';
+          pill.style.transform = 'translate(' + (br.left - nr.left) + 'px,' + (br.top - nr.top + br.height / 2 - 14) + 'px)';
         });
       });
       nav.addEventListener('pointerleave', place);
